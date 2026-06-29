@@ -1,0 +1,5 @@
+{
+  "k8s-master" = "ssh -i ./kubeadm-lab-key ubuntu@98.84.49.111"
+  "k8s-worker-1" = "ssh -i ./kubeadm-lab-key ubuntu@98.82.25.164"
+  "k8s-worker-2" = "ssh -i ./kubeadm-lab-key ubuntu@3.216.29.183"
+}

@@ -1,0 +1,25 @@
+# SSH keys
+kubeadm-lab-key
+kubeadm-lab-key.pub
+*.pem
+
+# Terraform local/state files
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
+terraform/tfplan
+terraform/*.tfplan
+terraform/crash.log
+terraform/crash.*.log
+
+# Sensitive generated files
+generated/*
+!generated/.gitkeep
+*join*.sh
+*.token
+
+# Local/editor files
+.DS_Store
+.vscode/
+.idea/

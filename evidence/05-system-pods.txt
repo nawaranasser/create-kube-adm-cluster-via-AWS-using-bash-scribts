@@ -1,0 +1,17 @@
+NAMESPACE     NAME                                       READY   STATUS    RESTARTS   AGE    IP                NODE           NOMINATED NODE   READINESS GATES
+default       nginx-demo-98d9dcdf8-45chm                 1/1     Running   0          9m1s   192.168.230.1     k8s-worker-1   <none>           <none>
+default       nginx-demo-98d9dcdf8-4nmrj                 1/1     Running   0          9m1s   192.168.140.1     k8s-worker-2   <none>           <none>
+default       nginx-demo-98d9dcdf8-ljcbk                 1/1     Running   0          9m1s   192.168.140.2     k8s-worker-2   <none>           <none>
+kube-system   calico-kube-controllers-845466664d-r7jd6   1/1     Running   0          22m    192.168.235.195   k8s-master     <none>           <none>
+kube-system   calico-node-b6kzh                          1/1     Running   0          22m    172.31.12.84      k8s-master     <none>           <none>
+kube-system   calico-node-kkm2v                          1/1     Running   0          13m    172.31.8.227      k8s-worker-2   <none>           <none>
+kube-system   calico-node-ztbtw                          1/1     Running   0          17m    172.31.15.131     k8s-worker-1   <none>           <none>
+kube-system   coredns-66bc5c9577-75s25                   1/1     Running   0          25m    192.168.235.194   k8s-master     <none>           <none>
+kube-system   coredns-66bc5c9577-9sf5n                   1/1     Running   0          25m    192.168.235.193   k8s-master     <none>           <none>
+kube-system   etcd-k8s-master                            1/1     Running   0          25m    172.31.12.84      k8s-master     <none>           <none>
+kube-system   kube-apiserver-k8s-master                  1/1     Running   0          25m    172.31.12.84      k8s-master     <none>           <none>
+kube-system   kube-controller-manager-k8s-master         1/1     Running   0          25m    172.31.12.84      k8s-master     <none>           <none>
+kube-system   kube-proxy-dp5ll                           1/1     Running   0          25m    172.31.12.84      k8s-master     <none>           <none>
+kube-system   kube-proxy-xhcdq                           1/1     Running   0          17m    172.31.15.131     k8s-worker-1   <none>           <none>
+kube-system   kube-proxy-zgvwm                           1/1     Running   0          13m    172.31.8.227      k8s-worker-2   <none>           <none>
+kube-system   kube-scheduler-k8s-master                  1/1     Running   0          25m    172.31.12.84      k8s-master     <none>           <none>

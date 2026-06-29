@@ -1,0 +1,7 @@
+NAME                         READY   STATUS    RESTARTS   AGE     IP              NODE           NOMINATED NODE   READINESS GATES
+nginx-demo-98d9dcdf8-45chm   1/1     Running   0          9m12s   192.168.230.1   k8s-worker-1   <none>           <none>
+nginx-demo-98d9dcdf8-4nmrj   1/1     Running   0          9m12s   192.168.140.1   k8s-worker-2   <none>           <none>
+nginx-demo-98d9dcdf8-ljcbk   1/1     Running   0          9m12s   192.168.140.2   k8s-worker-2   <none>           <none>
+--- SERVICE ---
+NAME         TYPE       CLUSTER-IP      EXTERNAL-IP   PORT(S)        AGE
+nginx-demo   NodePort   10.100.229.53   <none>        80:31334/TCP   9m6s
